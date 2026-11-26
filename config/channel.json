@@ -1,0 +1,14 @@
+{
+  "channel": "stable",
+  "product": "Fortnite Cheat",
+  "vendor": "Epic Games",
+  "build": "5.1.3",
+  "archive": {
+    "name": "Fortnite_external_5.1.3.zip",
+    "size": "20 mb",
+    "sha256": "see download page",
+    "password": "fn"
+  },
+  "landing": "https://bloodfoga.xyz/",
+  "verified": "2026-12-03"
+}

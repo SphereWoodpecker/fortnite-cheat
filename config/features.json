@@ -1,0 +1,50 @@
+{
+  "product": "Fortnite Cheat",
+  "build": "5.1.3",
+  "features": [
+    {
+      "id": "esp.players",
+      "on": true
+    },
+    {
+      "id": "esp.boxes",
+      "on": true
+    },
+    {
+      "id": "esp.distance",
+      "on": true
+    },
+    {
+      "id": "esp.health",
+      "on": true
+    },
+    {
+      "id": "esp.names",
+      "on": true
+    },
+    {
+      "id": "aim.smooth",
+      "on": true
+    },
+    {
+      "id": "aim.fov",
+      "on": true
+    },
+    {
+      "id": "aim.bone",
+      "on": true
+    },
+    {
+      "id": "radar.lobby",
+      "on": true
+    },
+    {
+      "id": "config.profiles",
+      "on": true
+    },
+    {
+      "id": "overlay.streamproof",
+      "on": true
+    }
+  ]
+}

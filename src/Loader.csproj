@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <AssemblyName>fortnite-cheat.Loader</AssemblyName>
+    <Version>5.1.3</Version>
+  </PropertyGroup>
+
+</Project>
